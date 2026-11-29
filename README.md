@@ -2,6 +2,8 @@
 
 A 3D-printable replacement battery cover for the Withings WBS01 connected body scale.
 
+![Rendering of the battery-facing side of the door, showing the two side latch hooks and the bottom tongue](render.png)
+
 > **Status: untested.** The model is built from ruler photos and a few caliper measurements. It has
 > not been test-fitted yet, so expect to tune a dimension or two.
 
@@ -14,6 +16,7 @@ This is an unofficial replacement part and is not affiliated with or endorsed by
 | `wbs01-battery-door.stl` | Print-ready mesh, already oriented for printing |
 | `wbs01-battery-door.step` | The same part as a solid, for editing in CAD |
 | `battery_door.py` | Source: a FreeCAD script that builds the door and writes both files |
+| `render.py` | FreeCAD script that renders the STEP file to `render.png` |
 
 ## Design
 
@@ -60,6 +63,13 @@ freecad.cmd battery_door.py
 ```
 
 The script checks that the result is a single valid solid and a watertight mesh before writing.
+
+To refresh the rendering above, run `render.py` in the FreeCAD GUI. It needs a display; a virtual
+one works:
+
+```sh
+xvfb-run -a freecad render.py
+```
 
 ### Tuning the fit
 
