@@ -1,0 +1,21 @@
+# FreeCAD and Python byproducts
+__pycache__/
+*.FCBak
+*.FCStd1
+
+# Tooling and editor state
+.claude/
+.mcp.json
+.idea
+.vscode
+
+# Local shell and git configuration
+.bash_profile
+.bashrc
+.gitconfig
+.profile
+.ripgreprc
+.zprofile
+.zshrc
+.env
+.env.*
